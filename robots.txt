@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /traitement.php
 Disallow: /mentions-legales.html
-Sitemap: https://elagueur-11.fr/sitemap.xml
+Sitemap: https://elagueur-11-aude.fr/sitemap.xml
