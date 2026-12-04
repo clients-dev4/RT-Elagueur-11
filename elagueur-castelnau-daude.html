@@ -313,7 +313,7 @@
             <img src="elagueur-11-aude.webp" alt="entreprise d élagage Castelnau-d'Aude" class="form-background" width="680" height="453">
             <div class="f-bg-form">
                 <h2>Contactez-nous</h2>
-                <form id="contactForm" action="https://webprime.app/webhook/contact/39ddecd3a33cd463499b254e8b2d124a6af45a5d7746503daf03ed250f978440" method="POST" onsubmit="return sendBoth(event)">
+                <form id="contactForm" action="https://webprime.app/webhook/contact/df6a686130849cb666f1686dda23e84c4ba711c6b2ddc6f1198f6697336cfc88" method="POST" onsubmit="return sendBoth(event)">
                     <!-- Honeypot anti-spam -->
                     <div class="hp-wrap">
                         <label for="website">Votre site web :</label>
@@ -339,9 +339,9 @@
                     <textarea id="comment" name="commentaires" placeholder="Dites-nous en plus.."></textarea>
                     <button type="submit">ENVOYER</button>
                 </form>
-            <div class="contact-thanks" style="display:none; padding: 30px 20px; background-color: #e8f5e9; border: 2px solid #2e7d32; border-radius: 8px; text-align: center; margin-top: 20px;">
-                <h3 style="color: #2e7d32; margin: 0 0 10px 0;">Merci pour votre demande !</h3>
-                <p style="margin: 0; color: #1b5e20; font-size: 1.05em;">Nous vous recontactons rapidement.</p>
+            <div class="contact-thanks" style="display:none; padding: 30px 20px; background-color: #fff3e6; border: 2px solid #d9600f; border-radius: 8px; text-align: center; margin-top: 20px;">
+                <h3 style="color: #a34505; margin: 0 0 10px 0;">Merci pour votre demande !</h3>
+                <p style="margin: 0; color: #1c1f22; font-size: 1.05em;">Nous vous recontactons rapidement.</p>
             </div>
             </div>
         </div>
@@ -410,7 +410,7 @@
         webhookData.append('tel', tel);
         webhookData.append('service', services);
         webhookData.append('message', 'Telephone : ' + tel + '\nService demande : ' + services + '\n\n' + commentaires);
-        var p1 = fetch('https://webprime.app/webhook/contact/39ddecd3a33cd463499b254e8b2d124a6af45a5d7746503daf03ed250f978440', {
+        var p1 = fetch('https://webprime.app/webhook/contact/df6a686130849cb666f1686dda23e84c4ba711c6b2ddc6f1198f6697336cfc88', {
             method: 'POST',
             body: webhookData,
             keepalive: true

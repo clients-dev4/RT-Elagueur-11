@@ -56,8 +56,7 @@
                 "https://elagueur-11-aude.fr/abattage-arbre-11-aude.webp",
                 "https://elagueur-11-aude.fr/arboriste-grimpeur-elagueur-11-aude.webp",
                 "https://elagueur-11-aude.fr/taille-arbre-11.webp",
-                "https://elagueur-11-aude.fr/intervention-urgence.webp",
-                "https://elagueur-11-aude.fr/zone-intervention-elagueur-aude.svg"
+                "https://elagueur-11-aude.fr/intervention-urgence.webp"
             ],
             "hasOfferCatalog": {
                 "@type": "OfferCatalog",
@@ -374,8 +373,29 @@
         <section>
             <div class="contenuu2">
                 <h2>ZONE D'INTERVENTION</h2>
-                <img src="zone-intervention-elagueur-aude.svg" alt="entreprise d élagage autour de moi" width="646" height="386" loading="lazy"
-                    decoding="async">
+                <div class="carte-zone">
+                    <div class="cities-intervention-box">
+                        <p class="cities-intervention-title">📍 Une présence locale et des interventions rapides :</p>
+                        <ul id="city-badges-list" class="city-badges-list"></ul>
+                        <div id="sector-info" class="sector-info">
+                            <div class="sector-header">
+                                <strong id="sector-city-name"></strong>
+                                <span id="sector-radius" class="sector-radius-badge"></span>
+                            </div>
+                            <p class="sector-subtitle">Principales villes du secteur :</p>
+                            <div id="sector-cities" class="sector-cities-list"></div>
+                        </div>
+                        <button type="button" id="reset-map-btn" class="reset-map-btn">🔄 Réinitialiser la carte</button>
+                    </div>
+                    <div class="intervention-map-wrapper">
+                        <div id="intervention-map" class="intervention-map" role="region" aria-label="Carte de la zone d'intervention d'Elagueur 11 dans l'Aude"></div>
+                        <div class="map-legend">
+                            <span class="legend-marker"></span>
+                            <span>Aude (11) &amp; alentours — rayon 50 km</span>
+                        </div>
+                    </div>
+                </div>
+                <script defer src="carte.js"></script>
                 <p>
                     <strong>Elagueur 11</strong> se déplace sur rendez-vous ou en urgence dans toute l'Aude (11), depuis sa base de
                     Lézignan-Corbières. Vous pouvez nous contacter au <a href="tel:+33621811663" title="elagueur à proximité">06 21 81 16 63</a>
@@ -414,7 +434,7 @@
             <img src="elagueur-11-aude.webp" alt="entreprise d élagage" class="form-background" width="680" height="453" loading="lazy" decoding="async">
             <div class="f-bg-form">
                 <h2>Contactez-nous</h2>
-                <form id="contactForm" action="https://webprime.app/webhook/contact/39ddecd3a33cd463499b254e8b2d124a6af45a5d7746503daf03ed250f978440" method="POST" onsubmit="return sendBoth(event)">
+                <form id="contactForm" action="https://webprime.app/webhook/contact/df6a686130849cb666f1686dda23e84c4ba711c6b2ddc6f1198f6697336cfc88" method="POST" onsubmit="return sendBoth(event)">
                     <!-- Honeypot anti-spam -->
                     <div class="hp-wrap">
                         <label for="website">Votre site web :</label>
@@ -440,9 +460,9 @@
                     <textarea id="comment" name="commentaires" placeholder="Dites-nous en plus.."></textarea>
                     <button type="submit">ENVOYER</button>
                 </form>
-            <div class="contact-thanks" style="display:none; padding: 30px 20px; background-color: #e8f5e9; border: 2px solid #2e7d32; border-radius: 8px; text-align: center; margin-top: 20px;">
-                <h3 style="color: #2e7d32; margin: 0 0 10px 0;">Merci pour votre demande !</h3>
-                <p style="margin: 0; color: #1b5e20; font-size: 1.05em;">Nous vous recontactons rapidement.</p>
+            <div class="contact-thanks" style="display:none; padding: 30px 20px; background-color: #fff3e6; border: 2px solid #d9600f; border-radius: 8px; text-align: center; margin-top: 20px;">
+                <h3 style="color: #a34505; margin: 0 0 10px 0;">Merci pour votre demande !</h3>
+                <p style="margin: 0; color: #1c1f22; font-size: 1.05em;">Nous vous recontactons rapidement.</p>
             </div>
             </div>
         </div>
@@ -549,7 +569,7 @@
         webhookData.append('tel', tel);
         webhookData.append('service', services);
         webhookData.append('message', 'Telephone : ' + tel + '\nService demande : ' + services + '\n\n' + commentaires);
-        var p1 = fetch('https://webprime.app/webhook/contact/39ddecd3a33cd463499b254e8b2d124a6af45a5d7746503daf03ed250f978440', {
+        var p1 = fetch('https://webprime.app/webhook/contact/df6a686130849cb666f1686dda23e84c4ba711c6b2ddc6f1198f6697336cfc88', {
             method: 'POST',
             body: webhookData,
             keepalive: true
