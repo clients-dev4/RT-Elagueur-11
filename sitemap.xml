@@ -34,6 +34,11 @@
         <image:caption>Intervention d'urgence sur un arbre tombé dans l'Aude</image:caption>
         <image:title>SOS elagage Aude</image:title>
     </image:image>
+    <image:image>
+        <image:loc>https://elagueur-11-aude.fr/zone-intervention-elagueur-aude.svg</image:loc>
+        <image:caption>Zone d'intervention d'Elagueur 11 dans l'Aude</image:caption>
+        <image:title>Entreprise d'élagage dans l'Aude</image:title>
+    </image:image>
 </url>
 <url>
 <loc>https://elagueur-11-aude.fr/elagage-arbre.html</loc>
